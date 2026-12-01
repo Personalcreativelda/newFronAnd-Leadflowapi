@@ -5,7 +5,6 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ThemeProvider } from "@/hooks/useTheme";
 import { ChatwootWidget } from "@/components/ChatwootWidget";
-import { MetaPixel } from "@/components/MetaPixel";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { ShaderGradientCanvas, ShaderGradient } from "@shadergradient/react";
 import { useIsMobile } from "@/hooks/use-mobile";
@@ -81,7 +80,6 @@ const App = () => {
             <Toaster />
             <Sonner />
             <ChatwootWidget />
-            <MetaPixel />
             <GoogleAnalytics />
             <BrowserRouter>
               <Routes>
