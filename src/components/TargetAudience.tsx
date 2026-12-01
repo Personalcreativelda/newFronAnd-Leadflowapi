@@ -8,7 +8,7 @@ const targets = [
   "É agência e quer centralizar os seus clientes",
 ];
 
-const VIDEO_ID = "IyZXXVLKKXY";
+const VIDEO_ID = "9952_P8rIKc";
 
 export const TargetAudience = () => {
   return (
@@ -20,7 +20,7 @@ export const TargetAudience = () => {
           <div className="relative w-full overflow-hidden rounded-2xl border border-border" style={{ paddingBottom: "56.25%" }}>
             <iframe
               className="absolute inset-0 h-full w-full"
-              src={`https://www.youtube.com/embed/${VIDEO_ID}?si=bCrrHzW0EdlZmm7H&rel=0&modestbranding=1`}
+              src={`https://www.youtube.com/embed/${VIDEO_ID}?rel=0&modestbranding=1`}
               title="LeadsFlow: veja como funciona"
               loading="lazy"
               frameBorder="0"
